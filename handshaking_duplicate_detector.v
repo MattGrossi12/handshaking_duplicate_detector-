@@ -39,7 +39,6 @@ reg rqn;
 localparam APPROVE  = 1'b1;
 localparam DECLINE  = 1'b0;
 
-
 /*
 Temos 2 estados em nossa FSM:
 
@@ -78,7 +77,6 @@ always @(*)
                 next_state = APPROVE;
             end
     end
-
 
 
 //Determinação do valor de saída:
